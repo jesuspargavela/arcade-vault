@@ -14,5 +14,15 @@ https://github.com/Klerith/fernando-skills
 ```bash
 npx skills@latest add Klerith/fernando-skills
 ```
+## Commands
 
-## Hola Mundo
+Package manager is pnpm (pinned in `package.json`).
+
+```bash
+pnpm dev                    # dev server
+pnpm build                  # production build
+pnpm lint                   # ESLint; pnpm lint <path> for a single file
+pnpm exec tsc --noEmit      # type check
+```
+
+No test runner is configured.
