@@ -1,26 +1,34 @@
 @import "tailwindcss";
+/* Tema completo de Arcade Vault. Va en la capa `components`: gana al reset de
+   Tailwind y las utilidades (p-4, text-cyan...) pueden sobrescribirlo. */
+@import "./arcade-vault.css" layer(components);
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
+/* Tokens del tema expuestos como utilidades: bg-bg-2, text-cyan, font-pixel... */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg: var(--bg);
+  --color-bg-2: var(--bg-2);
+  --color-bg-3: var(--bg-3);
+  --color-ink: var(--ink);
+  --color-ink-dim: var(--ink-dim);
+  --color-ink-faint: var(--ink-faint);
+  --color-cyan: var(--cyan);
+  --color-magenta: var(--magenta);
+  --color-yellow: var(--yellow);
+  --color-green: var(--green);
+  --color-gold: var(--gold);
+  --color-silver: var(--silver);
+  --color-bronze: var(--bronze);
+  --color-line: var(--line);
+  --color-line-2: var(--line-2);
+  --font-pixel: var(--pixel);
+  --font-mono: var(--mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* El diseño original no usa reset: se recuperan los valores del navegador de los
+   que depende y que el preflight de Tailwind elimina. */
+@layer base {
+  h1, h2, h3, h4, h5, h6 { font-weight: bold; }
+  button, input, select { letter-spacing: normal; }
+  input { padding: 1px 2px; }
+  ::placeholder { color: #757575; }
 }

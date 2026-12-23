@@ -10,18 +10,10 @@ Arcade Vault is a platform for playing online arcade games and competing for the
 
 The project follows Spec Driven Design through the `/spec` and `/spec-impl` skills from [Klerith/fernando-skills](https://github.com/Klerith/fernando-skills), installed with `npx skills@latest add Klerith/fernando-skills`.
 
-## Commands
+## Skills
 
-Package manager is pnpm (pinned in `package.json`).
+Always uses /frontend-design for designing ui intefaces.
 
-```bash
-pnpm dev                    # dev server
-pnpm build                  # production build
-pnpm lint                   # ESLint; pnpm lint <path> for a single file
-pnpm exec tsc --noEmit      # type check
-```
-
-No test runner is configured.
 
 ## Architecture
 
